@@ -1,0 +1,11 @@
+{
+  "name": "bayarkita",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/payment.test.js tests/qr.test.js"
+  },
+  "dependencies": {
+    "qrcode-generator": "^2.0.4"
+  }
+}

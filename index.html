@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e5f4f1">
+  <title>BayarKita — Pusat Pembayaran</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="logic.js"></script>
+  <script defer src="vendor/qrcode.js"></script>
+  <script defer src="qr.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="shell">
+    <aside class="sidebar glass">
+      <a class="brand" href="#home"><span class="brand-mark" aria-hidden="true">B</span><span>Bayar<span class="brand-accent">Kita</span><small>PAYMENT HUB</small></span></a>
+      <div class="nav-label">MENU UTAMA</div>
+      <nav id="navigation" aria-label="Navigasi utama"></nav>
+      <div class="side-note"><span class="side-note-icon">✦</span><strong>Mode simulasi</strong><p>Semua transaksi di sini menggunakan data demo.</p></div>
+    </aside>
+    <main>
+      <header class="topbar glass">
+        <div><span class="eyebrow">PUSAT PEMBAYARAN</span><div id="page-title" class="page-title">Beranda</div></div>
+        <div class="profile"><span class="avatar">D</span><span><strong>Pengguna Demo</strong><small>Personal account</small></span></div>
+      </header>
+      <div id="view" tabindex="-1"></div>
+      <footer>© BayarKita <span>·</span> Aplikasi simulasi pembayaran</footer>
+    </main>
+  </div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <dialog id="modal" aria-labelledby="modal-title"><div id="modal-content"></div></dialog>
+</body>
+</html>
